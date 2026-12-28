@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Where’s It From?</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <h1>
+          <svg width="52" height="52" viewBox="0 0 56 56" aria-hidden="true">
+            <circle
+              cx="25"
+              cy="30"
+              r="22"
+              fill="#7ecfff"
+              stroke="#17263b"
+              stroke-width="3"
+            />
+            <path
+              fill="#65c58a"
+              stroke="#17263b"
+              stroke-width="1.9"
+              d="M5 22Q10 8 25 8l3 6-8 4-1 6-5 1-2 5-7-4ZM16 32l8-2 8 6-7 6-2 8-5-5 1-6-5-3Z M46 26l-9 1-3 6 10 5q4-5 2-12Z"
+            />
+            <path
+              fill="#ff6853"
+              stroke="#17263b"
+              stroke-width="2.6"
+              d="M40 29C36 24 29 17 29 12a11 11 0 0 1 22 0q0 6-11 17Z"
+            />
+            <circle cx="40" cy="12" r="4" fill="white" /></svg
+          >Where’s It From<span>?</span>
+        </h1>
+        <nav>
+          <button id="sound" aria-label="Toggle sound"></button
+          ><button id="help"><i data-icon="help"></i>How to play</button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="status">
+        <strong id="round"></strong>
+        <div id="progress"></div>
+        <strong id="score"></strong>
+      </div>
+      <section id="board">
+        <div id="left">
+          <div id="frame">
+            <div id="scene">
+              <img id="photo" alt="Round photograph" draggable="false" />
+              <div id="markers"></div>
+            </div>
+            <button id="toggle" hidden></button>
+            <div id="tags"></div>
+            <div class="tools">
+              <button id="minus" aria-label="Zoom photo out">−</button
+              ><button id="plus" aria-label="Zoom photo in">+</button
+              ><button id="expand" aria-label="Expand photo">
+                <i data-icon="expand"></i>
+              </button>
+            </div>
+          </div>
+          <div id="credit"></div>
+        </div>
+        <aside id="panel">
+          <div id="guess">
+            <h2>Make your guess</h2>
+            <div id="search">
+              <i data-icon="search"></i
+              ><input
+                id="country"
+                placeholder="Type a country..."
+                aria-label="Country"
+                autocomplete="off"
+                spellcheck="false"
+                role="combobox"
+                aria-controls="list"
+                aria-expanded="false"
+              /><button id="clear" aria-label="Clear country" hidden>×</button>
+              <div id="list" role="listbox" hidden></div>
+            </div>
+            <div class="divider">or select on the map</div>
+            <div id="map">
+              <svg
+                id="atlas"
+                viewBox="0 0 1000 530"
+                aria-label="Select a country"
+                role="img"
+              ></svg>
+              <div class="tools">
+                <button id="mapPlus" aria-label="Zoom map in">+</button
+                ><button id="mapMinus" aria-label="Zoom map out">−</button>
+              </div>
+              <button id="mapExpand" aria-label="Expand map">
+                <i data-icon="expand"></i></button
+              ><output id="place" hidden></output>
+            </div>
+            <div id="hints" aria-live="polite"></div>
+            <button id="hint">
+              <i data-icon="bulb"></i><span>Get a hint</span
+              ><small>−20 pts</small>
+            </button>
+            <button class="primary" id="submit">
+              Submit guess<i data-icon="arrow"></i>
+            </button>
+          </div>
+          <div id="result" hidden aria-live="polite"></div>
+        </aside>
+      </section>
+      <section id="end" hidden></section>
+    </main>
+    <dialog id="rules">
+      <button class="close" aria-label="Close">×</button>
+      <h2>How to play</h2>
+      <p>
+        Inspect 10 photos. Zoom in and drag to find clues. Type a country or
+        pick it on the map, then submit your guess.
+      </p>
+      <p>
+        Look for the market or location shown in the photo. For a car, guess
+        where it was photographed. For a dish, guess where it originated.
+      </p>
+      <b>Only the highest match scores</b>
+      <p>
+        Exact country <b>100</b><br />Land neighbor <b>50</b><br />Same
+        continent <b>25</b>
+      </p>
+      <p>
+        Hints reveal a language and then the continent. Each costs 20 points
+        from that round, down to zero.
+      </p>
+      <p>
+        Easy rounds feature clear text or symbols. Medium rounds use language
+        and design. Hard rounds rely on subtle details.
+      </p>
+      <button class="primary">Got it</button>
+    </dialog>
+    <script src="world.js"></script>
+    <script src="rounds.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
