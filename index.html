@@ -3,8 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Where’s It From?</title>
-    <link rel="stylesheet" href="style.css?v=2" />
+    <title>Where’s It From? · Guess the Country Photo Game</title>
+    <meta name="description" content="Guess 10 countries from real photos of street signs, shops, transport and historical objects. Zoom in, use hints and discover the clues behind each answer.">
+    <link rel="canonical" href="https://lukasjt.github.io/wheres-it-from-play/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Where’s It From? · Guess the Country Photo Game">
+    <meta property="og:url" content="https://lukasjt.github.io/wheres-it-from-play/">
+    <meta property="og:description" content="Guess 10 countries from real photos of street signs, shops, transport and historical objects. Zoom in, use hints and discover the clues behind each answer.">
+    <meta name="theme-color" content="#ffd34c">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Where’s It From?", "description": "Guess 10 countries from real photos of street signs, shops, transport and historical objects. Zoom in, use hints and discover the clues behind each answer.", "url": "https://lukasjt.github.io/wheres-it-from-play/", "genre": "Geography quiz", "gamePlatform": "Web browser", "isAccessibleForFree": true, "inLanguage": "en"}</script>
+    <link rel="stylesheet" href="style.css?v=3" />
   </head>
   <body>
     <header>
@@ -112,6 +120,11 @@
         </aside>
       </section>
       <section id="end" hidden></section>
+      <footer class="more">
+        <a href="atlas/">Explore the photo atlas →</a>
+        <p>Practice with two countries at a time or play a 10-round geography quiz above.
+        The collection includes 100 real photos from 60 countries, including 20 historical objects.</p>
+      </footer>
     </main>
     <dialog id="rules">
       <button class="close" aria-label="Close">×</button>
@@ -148,7 +161,8 @@
       <button class="primary">Got it</button>
     </dialog>
     <script src="world.js"></script>
-    <script src="rounds.js?v=2"></script>
-    <script src="game.js?v=2"></script>
+    <script src="rounds.js?v=3"></script>
+    <script src="game.js?v=3"></script>
+    <script>if(location.protocol==="file:")document.querySelector(".more a").href="atlas/index.html"</script>
   </body>
 </html>

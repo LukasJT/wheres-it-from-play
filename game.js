@@ -326,6 +326,11 @@ document.addEventListener("keydown", (e) => {
 
 // A nearby coast counts only when the answer is an island country.
 const nearby = {
+  SGP: ["MYS","IDN"],
+  IDN: ["SGP","PHL","AUS"],
+  MDG: ["MOZ","COM","MUS","SYC"],
+  ISL: ["GRL","DNK","NOR","GBR","IRL"],
+  TWN: ["CHN","PHL","JPN"],
   JPN: ["KOR", "RUS", "TWN"],
   PHL: ["TWN", "MYS", "IDN"],
   GBR: ["IRL", "FRA", "BEL", "NLD"],
@@ -484,7 +489,7 @@ function showRound() {
     "</div>";
   $("question").textContent =
     round.category === "History" ? "Where was this made?" : "Make your guess";
-  photo.src = round.image + "?v=2";
+  photo.src = round.image + "?v=3";
   resetPhoto();
   resetMap();
   statusBar();
@@ -629,3 +634,4 @@ $("toggle").onclick = () => {
   $("toggle").textContent = $("markers").hidden ? "Show clues" : "Hide clues";
 };
 start();
+

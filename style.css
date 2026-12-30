@@ -756,3 +756,6 @@ body:has(.big) {
     height: min(58vw, 36dvh);
   }
 }
+
+.more { margin:32px auto; max-width:680px; text-align:center; font-size:14px; color:var(--muted); line-height:1.55 }
+.more a {font-size:17px; color:var(--ink); font-weight:750; text-underline-offset:4px}

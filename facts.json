@@ -1,0 +1,1182 @@
+{
+ "ARE": {
+  "latlng": [
+   24,
+   54
+  ],
+  "capital": [
+   "Abu Dhabi"
+  ],
+  "currencies": {
+   "AED": {
+    "name": "United Arab Emirates dirham",
+    "symbol": "د.إ"
+   }
+  },
+  "languages": {
+   "ara": "Arabic"
+  },
+  "area": 83600
+ },
+ "AUS": {
+  "latlng": [
+   -27,
+   133
+  ],
+  "capital": [
+   "Canberra"
+  ],
+  "currencies": {
+   "AUD": {
+    "name": "Australian dollar",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "eng": "English"
+  },
+  "area": 7692024
+ },
+ "BEL": {
+  "latlng": [
+   50.83333333,
+   4
+  ],
+  "capital": [
+   "Brussels"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "deu": "German",
+   "fra": "French",
+   "nld": "Dutch"
+  },
+  "area": 30528
+ },
+ "BGD": {
+  "latlng": [
+   24,
+   90
+  ],
+  "capital": [
+   "Dhaka"
+  ],
+  "currencies": {
+   "BDT": {
+    "name": "Bangladeshi taka",
+    "symbol": "৳"
+   }
+  },
+  "languages": {
+   "ben": "Bengali"
+  },
+  "area": 147570
+ },
+ "BGR": {
+  "latlng": [
+   43,
+   25
+  ],
+  "capital": [
+   "Sofia"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "bul": "Bulgarian"
+  },
+  "area": 110879
+ },
+ "BRA": {
+  "latlng": [
+   -10,
+   -55
+  ],
+  "capital": [
+   "Brasília"
+  ],
+  "currencies": {
+   "BRL": {
+    "name": "Brazilian real",
+    "symbol": "R$"
+   }
+  },
+  "languages": {
+   "por": "Portuguese"
+  },
+  "area": 8515767
+ },
+ "CAN": {
+  "latlng": [
+   60,
+   -95
+  ],
+  "capital": [
+   "Ottawa"
+  ],
+  "currencies": {
+   "CAD": {
+    "name": "Canadian dollar",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "eng": "English",
+   "fra": "French"
+  },
+  "area": 9984670
+ },
+ "CHE": {
+  "latlng": [
+   47,
+   8
+  ],
+  "capital": [
+   "Bern"
+  ],
+  "currencies": {
+   "CHF": {
+    "name": "Swiss franc",
+    "symbol": "Fr."
+   }
+  },
+  "languages": {
+   "fra": "French",
+   "gsw": "Swiss German",
+   "ita": "Italian",
+   "roh": "Romansh"
+  },
+  "area": 41284
+ },
+ "CHL": {
+  "latlng": [
+   -30,
+   -71
+  ],
+  "capital": [
+   "Santiago"
+  ],
+  "currencies": {
+   "CLP": {
+    "name": "Chilean peso",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "spa": "Spanish"
+  },
+  "area": 756102
+ },
+ "CHN": {
+  "latlng": [
+   35,
+   105
+  ],
+  "capital": [
+   "Beijing"
+  ],
+  "currencies": {
+   "CNY": {
+    "name": "Chinese yuan",
+    "symbol": "¥"
+   }
+  },
+  "languages": {
+   "zho": "Chinese"
+  },
+  "area": 9706961
+ },
+ "COL": {
+  "latlng": [
+   4,
+   -72
+  ],
+  "capital": [
+   "Bogotá"
+  ],
+  "currencies": {
+   "COP": {
+    "name": "Colombian peso",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "spa": "Spanish"
+  },
+  "area": 1141748
+ },
+ "DEU": {
+  "latlng": [
+   51,
+   9
+  ],
+  "capital": [
+   "Berlin"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "deu": "German"
+  },
+  "area": 357114
+ },
+ "DNK": {
+  "latlng": [
+   56,
+   10
+  ],
+  "capital": [
+   "Copenhagen"
+  ],
+  "currencies": {
+   "DKK": {
+    "name": "Danish krone",
+    "symbol": "kr"
+   }
+  },
+  "languages": {
+   "dan": "Danish"
+  },
+  "area": 43094
+ },
+ "DZA": {
+  "latlng": [
+   28,
+   3
+  ],
+  "capital": [
+   "Algiers"
+  ],
+  "currencies": {
+   "DZD": {
+    "name": "Algerian dinar",
+    "symbol": "د.ج"
+   }
+  },
+  "languages": {
+   "ara": "Arabic"
+  },
+  "area": 2381741
+ },
+ "ECU": {
+  "latlng": [
+   -2,
+   -77.5
+  ],
+  "capital": [
+   "Quito"
+  ],
+  "currencies": {
+   "USD": {
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "spa": "Spanish"
+  },
+  "area": 276841
+ },
+ "EGY": {
+  "latlng": [
+   27,
+   30
+  ],
+  "capital": [
+   "Cairo"
+  ],
+  "currencies": {
+   "EGP": {
+    "name": "Egyptian pound",
+    "symbol": "£"
+   }
+  },
+  "languages": {
+   "ara": "Arabic"
+  },
+  "area": 1002450
+ },
+ "ESP": {
+  "latlng": [
+   40,
+   -4
+  ],
+  "capital": [
+   "Madrid"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "spa": "Spanish"
+  },
+  "area": 505992
+ },
+ "ETH": {
+  "latlng": [
+   8,
+   38
+  ],
+  "capital": [
+   "Addis Ababa"
+  ],
+  "currencies": {
+   "ETB": {
+    "name": "Ethiopian birr",
+    "symbol": "Br"
+   }
+  },
+  "languages": {
+   "amh": "Amharic"
+  },
+  "area": 1104300
+ },
+ "FIN": {
+  "latlng": [
+   64,
+   26
+  ],
+  "capital": [
+   "Helsinki"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "fin": "Finnish",
+   "swe": "Swedish"
+  },
+  "area": 338424
+ },
+ "FRA": {
+  "latlng": [
+   46,
+   2
+  ],
+  "capital": [
+   "Paris"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "fra": "French"
+  },
+  "area": 551695
+ },
+ "GBR": {
+  "latlng": [
+   54,
+   -2
+  ],
+  "capital": [
+   "London"
+  ],
+  "currencies": {
+   "GBP": {
+    "name": "British pound",
+    "symbol": "£"
+   }
+  },
+  "languages": {
+   "eng": "English"
+  },
+  "area": 242900
+ },
+ "GHA": {
+  "latlng": [
+   8,
+   -2
+  ],
+  "capital": [
+   "Accra"
+  ],
+  "currencies": {
+   "GHS": {
+    "name": "Ghanaian cedi",
+    "symbol": "₵"
+   }
+  },
+  "languages": {
+   "eng": "English"
+  },
+  "area": 238533
+ },
+ "GRC": {
+  "latlng": [
+   39,
+   22
+  ],
+  "capital": [
+   "Athens"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "ell": "Greek"
+  },
+  "area": 131990
+ },
+ "HUN": {
+  "latlng": [
+   47,
+   20
+  ],
+  "capital": [
+   "Budapest"
+  ],
+  "currencies": {
+   "HUF": {
+    "name": "Hungarian forint",
+    "symbol": "Ft"
+   }
+  },
+  "languages": {
+   "hun": "Hungarian"
+  },
+  "area": 93028
+ },
+ "IDN": {
+  "latlng": [
+   -5,
+   120
+  ],
+  "capital": [
+   "Jakarta"
+  ],
+  "currencies": {
+   "IDR": {
+    "name": "Indonesian rupiah",
+    "symbol": "Rp"
+   }
+  },
+  "languages": {
+   "ind": "Indonesian"
+  },
+  "area": 1904569
+ },
+ "IND": {
+  "latlng": [
+   20,
+   77
+  ],
+  "capital": [
+   "New Delhi"
+  ],
+  "currencies": {
+   "INR": {
+    "name": "Indian rupee",
+    "symbol": "₹"
+   }
+  },
+  "languages": {
+   "eng": "English",
+   "hin": "Hindi",
+   "tam": "Tamil"
+  },
+  "area": 3287590
+ },
+ "IRL": {
+  "latlng": [
+   53,
+   -8
+  ],
+  "capital": [
+   "Dublin"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "eng": "English",
+   "gle": "Irish"
+  },
+  "area": 70273
+ },
+ "IRN": {
+  "latlng": [
+   32,
+   53
+  ],
+  "capital": [
+   "Tehran"
+  ],
+  "currencies": {
+   "IRR": {
+    "name": "Iranian rial",
+    "symbol": "﷼"
+   }
+  },
+  "languages": {
+   "fas": "Persian (Farsi)"
+  },
+  "area": 1648195
+ },
+ "ISL": {
+  "latlng": [
+   65,
+   -18
+  ],
+  "capital": [
+   "Reykjavik"
+  ],
+  "currencies": {
+   "ISK": {
+    "name": "Icelandic króna",
+    "symbol": "kr"
+   }
+  },
+  "languages": {
+   "isl": "Icelandic"
+  },
+  "area": 103000
+ },
+ "ISR": {
+  "latlng": [
+   31.47,
+   35.13
+  ],
+  "capital": [
+   "Jerusalem"
+  ],
+  "currencies": {
+   "ILS": {
+    "name": "Israeli new shekel",
+    "symbol": "₪"
+   }
+  },
+  "languages": {
+   "ara": "Arabic",
+   "heb": "Hebrew"
+  },
+  "area": 20770
+ },
+ "ITA": {
+  "latlng": [
+   42.83333333,
+   12.83333333
+  ],
+  "capital": [
+   "Rome"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "ita": "Italian"
+  },
+  "area": 301336
+ },
+ "JPN": {
+  "latlng": [
+   36,
+   138
+  ],
+  "capital": [
+   "Tokyo"
+  ],
+  "currencies": {
+   "JPY": {
+    "name": "Japanese yen",
+    "symbol": "¥"
+   }
+  },
+  "languages": {
+   "jpn": "Japanese"
+  },
+  "area": 377930
+ },
+ "KEN": {
+  "latlng": [
+   1,
+   38
+  ],
+  "capital": [
+   "Nairobi"
+  ],
+  "currencies": {
+   "KES": {
+    "name": "Kenyan shilling",
+    "symbol": "Sh"
+   }
+  },
+  "languages": {
+   "eng": "English",
+   "swa": "Swahili"
+  },
+  "area": 580367
+ },
+ "KHM": {
+  "latlng": [
+   13,
+   105
+  ],
+  "capital": [
+   "Phnom Penh"
+  ],
+  "currencies": {
+   "KHR": {
+    "name": "Cambodian riel",
+    "symbol": "៛"
+   },
+   "USD": {
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "khm": "Khmer"
+  },
+  "area": 181035
+ },
+ "KOR": {
+  "latlng": [
+   37,
+   127.5
+  ],
+  "capital": [
+   "Seoul"
+  ],
+  "currencies": {
+   "KRW": {
+    "name": "South Korean won",
+    "symbol": "₩"
+   }
+  },
+  "languages": {
+   "kor": "Korean"
+  },
+  "area": 100210
+ },
+ "LVA": {
+  "latlng": [
+   57,
+   25
+  ],
+  "capital": [
+   "Riga"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "lav": "Latvian"
+  },
+  "area": 64559
+ },
+ "MAR": {
+  "latlng": [
+   32,
+   -5
+  ],
+  "capital": [
+   "Rabat"
+  ],
+  "currencies": {
+   "MAD": {
+    "name": "Moroccan dirham",
+    "symbol": "د.م."
+   }
+  },
+  "languages": {
+   "ara": "Arabic",
+   "ber": "Berber"
+  },
+  "area": 446550
+ },
+ "MDG": {
+  "latlng": [
+   -20,
+   47
+  ],
+  "capital": [
+   "Antananarivo"
+  ],
+  "currencies": {
+   "MGA": {
+    "name": "Malagasy ariary",
+    "symbol": "Ar"
+   }
+  },
+  "languages": {
+   "fra": "French",
+   "mlg": "Malagasy"
+  },
+  "area": 587041
+ },
+ "MEX": {
+  "latlng": [
+   23,
+   -102
+  ],
+  "capital": [
+   "Mexico City"
+  ],
+  "currencies": {
+   "MXN": {
+    "name": "Mexican peso",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "spa": "Spanish"
+  },
+  "area": 1964375
+ },
+ "MLI": {
+  "latlng": [
+   17,
+   -4
+  ],
+  "capital": [
+   "Bamako"
+  ],
+  "currencies": {
+   "XOF": {
+    "name": "West African CFA franc",
+    "symbol": "Fr"
+   }
+  },
+  "languages": {
+   "fra": "French"
+  },
+  "area": 1240192
+ },
+ "MYS": {
+  "latlng": [
+   2.5,
+   112.5
+  ],
+  "capital": [
+   "Kuala Lumpur"
+  ],
+  "currencies": {
+   "MYR": {
+    "name": "Malaysian ringgit",
+    "symbol": "RM"
+   }
+  },
+  "languages": {
+   "eng": "English",
+   "msa": "Malay"
+  },
+  "area": 330803
+ },
+ "NGA": {
+  "latlng": [
+   10,
+   8
+  ],
+  "capital": [
+   "Abuja"
+  ],
+  "currencies": {
+   "NGN": {
+    "name": "Nigerian naira",
+    "symbol": "₦"
+   }
+  },
+  "languages": {
+   "eng": "English"
+  },
+  "area": 923768
+ },
+ "NLD": {
+  "latlng": [
+   52.5,
+   5.75
+  ],
+  "capital": [
+   "Amsterdam"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "nld": "Dutch"
+  },
+  "area": 41850
+ },
+ "NOR": {
+  "latlng": [
+   62,
+   10
+  ],
+  "capital": [
+   "Oslo"
+  ],
+  "currencies": {
+   "NOK": {
+    "name": "Norwegian krone",
+    "symbol": "kr"
+   }
+  },
+  "languages": {
+   "nno": "Norwegian Nynorsk",
+   "nob": "Norwegian Bokmål",
+   "smi": "Sami"
+  },
+  "area": 323802
+ },
+ "PER": {
+  "latlng": [
+   -10,
+   -76
+  ],
+  "capital": [
+   "Lima"
+  ],
+  "currencies": {
+   "PEN": {
+    "name": "Peruvian sol",
+    "symbol": "S/."
+   }
+  },
+  "languages": {
+   "aym": "Aymara",
+   "que": "Quechua",
+   "spa": "Spanish"
+  },
+  "area": 1285216
+ },
+ "PHL": {
+  "latlng": [
+   13,
+   122
+  ],
+  "capital": [
+   "Manila"
+  ],
+  "currencies": {
+   "PHP": {
+    "name": "Philippine peso",
+    "symbol": "₱"
+   }
+  },
+  "languages": {
+   "eng": "English",
+   "fil": "Filipino"
+  },
+  "area": 342353
+ },
+ "POL": {
+  "latlng": [
+   52,
+   20
+  ],
+  "capital": [
+   "Warsaw"
+  ],
+  "currencies": {
+   "PLN": {
+    "name": "Polish złoty",
+    "symbol": "zł"
+   }
+  },
+  "languages": {
+   "pol": "Polish"
+  },
+  "area": 312679
+ },
+ "PRK": {
+  "latlng": [
+   40,
+   127
+  ],
+  "capital": [
+   "Pyongyang"
+  ],
+  "currencies": {
+   "KPW": {
+    "name": "North Korean won",
+    "symbol": "₩"
+   }
+  },
+  "languages": {
+   "kor": "Korean"
+  },
+  "area": 120538
+ },
+ "ROU": {
+  "latlng": [
+   46,
+   25
+  ],
+  "capital": [
+   "Bucharest"
+  ],
+  "currencies": {
+   "RON": {
+    "name": "Romanian leu",
+    "symbol": "lei"
+   }
+  },
+  "languages": {
+   "ron": "Romanian"
+  },
+  "area": 238391
+ },
+ "SGP": {
+  "latlng": [
+   1.36666666,
+   103.8
+  ],
+  "capital": [
+   "Singapore"
+  ],
+  "currencies": {
+   "SGD": {
+    "name": "Singapore dollar",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "eng": "English",
+   "msa": "Malay",
+   "tam": "Tamil",
+   "zho": "Chinese"
+  },
+  "area": 710
+ },
+ "SMR": {
+  "latlng": [
+   43.76666666,
+   12.41666666
+  ],
+  "capital": [
+   "City of San Marino"
+  ],
+  "currencies": {
+   "EUR": {
+    "name": "Euro",
+    "symbol": "€"
+   }
+  },
+  "languages": {
+   "ita": "Italian"
+  },
+  "area": 61
+ },
+ "SWE": {
+  "latlng": [
+   62,
+   15
+  ],
+  "capital": [
+   "Stockholm"
+  ],
+  "currencies": {
+   "SEK": {
+    "name": "Swedish krona",
+    "symbol": "kr"
+   }
+  },
+  "languages": {
+   "swe": "Swedish"
+  },
+  "area": 450295
+ },
+ "THA": {
+  "latlng": [
+   15,
+   100
+  ],
+  "capital": [
+   "Bangkok"
+  ],
+  "currencies": {
+   "THB": {
+    "name": "Thai baht",
+    "symbol": "฿"
+   }
+  },
+  "languages": {
+   "tha": "Thai"
+  },
+  "area": 513120
+ },
+ "TUR": {
+  "latlng": [
+   39,
+   35
+  ],
+  "capital": [
+   "Ankara"
+  ],
+  "currencies": {
+   "TRY": {
+    "name": "Turkish lira",
+    "symbol": "₺"
+   }
+  },
+  "languages": {
+   "tur": "Turkish"
+  },
+  "area": 783562
+ },
+ "TWN": {
+  "latlng": [
+   23.5,
+   121
+  ],
+  "capital": [
+   "Taipei"
+  ],
+  "currencies": {
+   "TWD": {
+    "name": "New Taiwan dollar",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "zho": "Chinese"
+  },
+  "area": 36193
+ },
+ "UKR": {
+  "latlng": [
+   49,
+   32
+  ],
+  "capital": [
+   "Kyiv"
+  ],
+  "currencies": {
+   "UAH": {
+    "name": "Ukrainian hryvnia",
+    "symbol": "₴"
+   }
+  },
+  "languages": {
+   "ukr": "Ukrainian"
+  },
+  "area": 603500
+ },
+ "USA": {
+  "latlng": [
+   38,
+   -97
+  ],
+  "capital": [
+   "Washington D.C."
+  ],
+  "currencies": {
+   "USD": {
+    "name": "United States dollar",
+    "symbol": "$"
+   }
+  },
+  "languages": {
+   "eng": "English"
+  },
+  "area": 9372610
+ },
+ "UZB": {
+  "latlng": [
+   41,
+   64
+  ],
+  "capital": [
+   "Tashkent"
+  ],
+  "currencies": {
+   "UZS": {
+    "name": "Uzbekistani soʻm",
+    "symbol": "so'm"
+   }
+  },
+  "languages": {
+   "rus": "Russian",
+   "uzb": "Uzbek"
+  },
+  "area": 447400
+ },
+ "VNM": {
+  "latlng": [
+   16.16666666,
+   107.83333333
+  ],
+  "capital": [
+   "Hanoi"
+  ],
+  "currencies": {
+   "VND": {
+    "name": "Vietnamese đồng",
+    "symbol": "₫"
+   }
+  },
+  "languages": {
+   "vie": "Vietnamese"
+  },
+  "area": 331212
+ },
+ "ZAF": {
+  "latlng": [
+   -29,
+   24
+  ],
+  "capital": [
+   "Pretoria",
+   "Bloemfontein",
+   "Cape Town"
+  ],
+  "currencies": {
+   "ZAR": {
+    "name": "South African rand",
+    "symbol": "R"
+   }
+  },
+  "languages": {
+   "afr": "Afrikaans",
+   "eng": "English",
+   "nbl": "Southern Ndebele",
+   "nso": "Northern Sotho",
+   "sot": "Southern Sotho",
+   "ssw": "Swazi",
+   "tsn": "Tswana",
+   "tso": "Tsonga",
+   "ven": "Venda",
+   "xho": "Xhosa",
+   "zul": "Zulu"
+  },
+  "area": 1221037
+ }
+}
