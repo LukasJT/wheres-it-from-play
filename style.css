@@ -136,19 +136,6 @@ i {
   gap: 6px;
   flex: 1;
 }
-#progress b {
-  height: 10px;
-  border-radius: 8px;
-  background: #e4e5df;
-  flex: 1;
-}
-#progress .current {
-  background: var(--yellow);
-  border: 1.6px solid var(--ink);
-}
-#progress .done {
-  background: #42b98a;
-}
 #score {
   gap: 8px;
   font-size: 18px;
@@ -672,5 +659,100 @@ body:has(.big) {
 @media (max-width: 360px) {
   #toggle {
     padding: 0 8px;
+  }
+}
+
+#status {
+  margin: 22px 0 4px;
+}
+#progress b,
+#legend b {
+  display: grid;
+  place-items: center;
+  border-radius: 7px;
+  color: #182333;
+  font:
+    bold 16px/1 Arial,
+    sans-serif;
+}
+#progress b {
+  height: 21px;
+  flex: 1;
+}
+#progress .current {
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+#legend {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin: 0 auto 18px;
+  color: #475463;
+  font-size: 13px;
+}
+#legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+#legend b {
+  width: 18px;
+  height: 18px;
+  font-size: 14px;
+  border-radius: 5px;
+}
+.exact {
+  background: #52ce91;
+}
+.near {
+  background: #ffda48;
+}
+.region {
+  background: #ffa454;
+}
+.miss {
+  background: #ff7977;
+}
+.pending {
+  background: #e1e3e5;
+}
+.origin {
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+@media (max-width: 760px) {
+  #status {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    margin-top: 9px;
+    gap: 7px;
+  }
+  #progress {
+    grid-row: 2;
+    grid-column: 1/-1;
+  }
+  #progress b {
+    height: 18px;
+    font-size: 14px;
+    border-radius: 5px;
+  }
+  #legend {
+    gap: 3px;
+    font-size: clamp(9px, 2.65vw, 12px);
+    justify-content: space-between;
+    margin: 7px auto 12px;
+  }
+  #legend span {
+    gap: 2px;
+  }
+  #legend b {
+    width: 13px;
+    height: 13px;
+    border-radius: 4px;
+    font-size: 11px;
+  }
+  #frame {
+    height: min(58vw, 36dvh);
   }
 }

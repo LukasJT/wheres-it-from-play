@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Where’s It From?</title>
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=2" />
   </head>
   <body>
     <header>
@@ -46,6 +46,7 @@
         <div id="progress"></div>
         <strong id="score"></strong>
       </div>
+      <div id="legend" aria-label="Round results key"></div>
       <section id="board">
         <div id="left">
           <div id="frame">
@@ -67,7 +68,7 @@
         </div>
         <aside id="panel">
           <div id="guess">
-            <h2>Make your guess</h2>
+            <h2 id="question">Make your guess</h2>
             <div id="search">
               <i data-icon="search"></i
               ><input
@@ -116,21 +117,29 @@
       <button class="close" aria-label="Close">×</button>
       <h2>How to play</h2>
       <p>
-        Inspect 10 photos. Zoom in and drag to find clues. Type a country or
-        pick it on the map, then submit your guess.
+        Inspect 10 photos from 10 countries across at least five continents.
+        Zoom in and drag to find clues. Type a country or pick it on the map,
+        then submit your guess.
       </p>
       <p>
         Look for the market or location shown in the photo. For a car, guess
-        where it was photographed. For a dish, guess where it originated.
+        where it was photographed. For History, pick the modern country where
+        the object was made. For maps, look for clues to the printer’s location.
       </p>
       <b>Only the highest match scores</b>
       <p>
-        Exact country <b>100</b><br />Land neighbor <b>50</b><br />Same
-        continent <b>25</b>
+        Exact country <b>100</b><br />Neighbor <b>50</b><br />Same continent
+        <b>25</b>
       </p>
       <p>
-        Hints reveal a language and then the continent. Each costs 20 points
-        from that round, down to zero.
+        Land borders count first, even across continents. Island rounds also
+        accept a short list of nearby countries as neighbors. The bar shows your
+        match before hints.
+      </p>
+      <p>
+        Your first hint points to a detail or gives a historical date. The
+        second reveals the continent. Each costs 20 points from that round, down
+        to zero.
       </p>
       <p>
         Easy rounds feature clear text or symbols. Medium rounds use language
@@ -139,7 +148,7 @@
       <button class="primary">Got it</button>
     </dialog>
     <script src="world.js"></script>
-    <script src="rounds.js"></script>
-    <script src="game.js"></script>
+    <script src="rounds.js?v=2"></script>
+    <script src="game.js?v=2"></script>
   </body>
 </html>

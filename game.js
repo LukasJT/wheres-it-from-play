@@ -197,12 +197,7 @@ function zoomer(box, isMap, plus, minus, expand) {
     if (!W || !H) return;
     const ratio = isMap ? 1000 / 530 : photo.naturalWidth / photo.naturalHeight;
     if (!ratio) return;
-    const fit = Math.min(W / ratio, H),
-      cover = Math.max(W / ratio, H);
-    h =
-      isMap || box.classList.contains("big") || answered || cover / fit > 1.28
-        ? fit
-        : cover;
+    h = Math.min(W / ratio, H);
     w = h * ratio;
     x = clamp(x, Math.max(0, (w * scale - W) / 2));
     y = clamp(y, Math.max(0, (h * scale - H) / 2));
@@ -329,71 +324,140 @@ document.addEventListener("keydown", (e) => {
     document.querySelector('.big button[id$="xpand"]')?.click();
 });
 
-let previous = [];
+// A nearby coast counts only when the answer is an island country.
+const nearby = {
+  JPN: ["KOR", "RUS", "TWN"],
+  PHL: ["TWN", "MYS", "IDN"],
+  GBR: ["IRL", "FRA", "BEL", "NLD"],
+  IRL: ["GBR", "FRA"],
+  AUS: ["PNG", "IDN", "TLS", "NZL"],
+  NZL: ["AUS", "NCL", "FJI", "TON"],
+};
+// Include the Hans Island boundary and French overseas land borders.
+const additionalBorders = [
+  "CAN DNK",
+  "CAN GRL",
+  "FRA BRA",
+  "FRA SUR",
+  "FRA NLD",
+];
+function neighbors(a, b) {
+  const [x, y] = [a[0], b[0]];
+  return (
+    a[3].includes(y) ||
+    b[3].includes(x) ||
+    nearby[x]?.includes(y) ||
+    additionalBorders.some(
+      (pair) => pair === x + " " + y || pair === y + " " + x,
+    )
+  );
+}
+const marks = {
+  100: ["exact", "✓", "Exact"],
+  50: ["near", "↔", "Neighbor"],
+  25: ["region", "≈", "Continent"],
+  0: ["miss", "×", "Wrong"],
+  pending: ["pending", "·", "Unplayed"],
+};
+const plays = new Map();
 let deck, index, total, hints, history, round, answer;
-function start(first = false) {
-  if (previous.length + 10 > rounds.length) previous = [];
-  const pool = rounds.filter((r) => !previous.includes(r));
-  deck = [];
+function deal() {
+  // Explore mixed sets, prioritizing photos that haven't been seen recently.
+  let winner,
+    best = -Infinity;
+  for (let trial = 0; trial < 250; trial++) {
+    const candidates = rounds
+      .map((r) => [
+        r,
+        Math.random() - (trial % 2 ? (plays.get(r) || 0) * 0.5 : 0),
+      ])
+      .sort((a, b) => b[1] - a[1]);
+    const countries = new Set(),
+      regions = new Set(),
+      categories = new Set(),
+      cards = [];
+    let easy = 0,
+      old = 0,
+      seen = 0;
+    for (const [r] of candidates) {
+      if (
+        countries.has(r.answer) ||
+        (r.difficulty === "Easy" && easy >= 2) ||
+        (r.category === "History" && old >= 2)
+      )
+        continue;
+      countries.add(r.answer);
+      regions.add(byCode[r.answer][2]);
+      categories.add(r.category);
+      easy += Number(r.difficulty === "Easy");
+      old += Number(r.category === "History");
+      seen += plays.get(r) || 0;
+      cards.push(r);
+      if (cards.length === 10) break;
+    }
+    if (cards.length !== 10 || regions.size < 5) continue;
+    const value = categories.size + old * 2 + Math.random() * 3 - seen * 4;
+    if (value > best) {
+      best = value;
+      winner = cards;
+    }
+  }
+  if (!winner)
+    throw Error(
+      "Check the available countries, continents and difficulty mix.",
+    );
+  for (const r of winner) plays.set(r, (plays.get(r) || 0) + 1);
+  for (let i = winner.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [winner[i], winner[j]] = [winner[j], winner[i]];
+  }
+  return winner;
+}
+function start() {
+  deck = deal();
   index = total = 0;
   history = [];
-  // Reserve space for frequently occurring answers across successive games.
-  const laterGames = Math.floor(pool.length / 10) - 1;
-  while (deck.length < 10) {
-    const weight = (r) => {
-      const count = pool.filter((t) => t.answer === r.answer).length;
-      const urgency = count - 2 * laterGames;
-      const due =
-        urgency > 0 &&
-        (10 - deck.length <= urgency + 1 ||
-          !deck.some((t) => t.answer === r.answer));
-      return (
-        Math.random() * 2 +
-        (due ? 10 : 0) +
-        3 * !deck.some((t) => t.answer === r.answer) +
-        2 * !deck.some((t) => byCode[t.answer][2] === byCode[r.answer][2]) +
-        1.5 * !deck.some((t) => t.category === r.category) +
-        3 * !deck.some((t) => t.difficulty === r.difficulty) +
-        2 * (r.category !== deck.at(-1)?.category) -
-        12 * (r.answer === deck.at(-1)?.answer)
-      );
-    };
-    const next =
-      first && !deck.length
-        ? pool[0]
-        : pool.map((r) => [weight(r), r]).sort((a, b) => b[0] - a[0])[0][1];
-    deck.push(pool.splice(pool.indexOf(next), 1)[0]);
-  }
-  // Randomize positions after balancing so repeated countries have no fixed slot.
-  const firstFree = first ? 1 : 0;
-  for (let attempt = 0; attempt < 30; attempt++) {
-    for (let i = deck.length - 1; i > firstFree; i--) {
-      const j = firstFree + Math.floor(Math.random() * (i - firstFree + 1));
-      [deck[i], deck[j]] = [deck[j], deck[i]];
-    }
-    if (deck.every((r, i) => !i || r.answer !== deck[i - 1].answer)) break;
-  }
-  previous.push(...deck);
   $("end").hidden = true;
   $("board").hidden = false;
   showRound();
 }
+$("legend").innerHTML = [100, 50, 25, 0, "pending"]
+  .map((key) => {
+    const [color, symbol, label] = marks[key];
+    return (
+      '<span><b class="' +
+      color +
+      '" aria-hidden="true">' +
+      symbol +
+      "</b>" +
+      label +
+      "</span>"
+    );
+  })
+  .join("");
 function statusBar() {
   $("round").innerHTML = "Round " + (index + 1) + " <span>/ 10</span>";
   $("score").innerHTML = icon("trophy", 21) + total + " pts";
   $("progress").innerHTML = deck
-    .map(
-      (_, i) =>
-        '<b class="' +
-        (i < index || (i === index && answered)
-          ? "done"
-          : i === index
-            ? "current"
-            : "") +
-        '"></b>',
-    )
+    .map((_, i) => {
+      const [color, symbol, label] = marks[history[i]?.[2] ?? "pending"];
+      const note = "Round " + (i + 1) + ", " + label;
+      return (
+        '<b role="img" aria-label="' +
+        note +
+        '" title="' +
+        note +
+        '" class="' +
+        color +
+        (i === index && !answered ? " current" : "") +
+        '">' +
+        symbol +
+        "</b>"
+      );
+    })
     .join("");
 }
+
 function showRound() {
   round = deck[index];
   answer = byCode[round.answer];
@@ -418,7 +482,9 @@ function showRound() {
     '">' +
     round.difficulty +
     "</div>";
-  photo.src = round.image;
+  $("question").textContent =
+    round.category === "History" ? "Where was this made?" : "Make your guess";
+  photo.src = round.image + "?v=2";
   resetPhoto();
   resetMap();
   statusBar();
@@ -429,21 +495,13 @@ $("hint").onclick = () => {
   hints++;
   tone(520);
   $("hints").textContent =
-    "Language · " +
-    round.language +
+    (round.date ? "Date · " + round.date : round.hint) +
     (hints === 2 ? "   /   Continent · " + answer[2] : "");
   $("hint").querySelector("span").textContent = "One more hint";
   $("hint").hidden = hints === 2;
 };
 function grade(a, b, h) {
-  const base =
-    a === b
-      ? 100
-      : a[3].includes(b[0]) || b[3].includes(a[0])
-        ? 50
-        : a[2] === b[2]
-          ? 25
-          : 0;
+  const base = a === b ? 100 : neighbors(a, b) ? 50 : a[2] === b[2] ? 25 : 0;
   return [base, Math.max(0, base - 20 * h)];
 }
 function submit() {
@@ -460,7 +518,7 @@ function submit() {
   }
   answered = true;
   const [base, points] = grade(answer, c, hints);
-  history.push([answer[1], points]);
+  history.push([answer[1], points, base]);
   total += points;
   statusBar();
   tone(base === 100 ? 880 : base ? 520 : 260);
@@ -512,7 +570,11 @@ function submit() {
     points +
     " pts</div><h2>" +
     answer[1] +
-    "</h2><div>Your guess · " +
+    "</h2>" +
+    (round.place
+      ? '<div class="origin">' + round.place + " · " + round.date + "</div>"
+      : "") +
+    "<div>Your guess · " +
     c[1] +
     (hints
       ? "<br>" + base + " base points − " + hints * 20 + " for hints"
@@ -566,4 +628,4 @@ $("toggle").onclick = () => {
   $("markers").hidden = !$("markers").hidden;
   $("toggle").textContent = $("markers").hidden ? "Show clues" : "Hide clues";
 };
-start(true);
+start();
